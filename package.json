@@ -14,7 +14,7 @@
     "start": "vite --open"
   },
   "dependencies": {
-    "kaplay": "4000.0.0-alpha.25"
+    "kaplay": "4000.0.0-alpha.28"
   },
   "devDependencies": {
     "@commitlint/cli": "21.3.0",
